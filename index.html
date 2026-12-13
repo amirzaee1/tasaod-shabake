@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تصاعد شبکه</title>
+<meta name="description" content="هر نفر ماهی فقط یه نفر میاره. یازده ماه بعد شبکه‌ت چند نفره و پورسانتت چقدره؟">
+<meta property="og:title" content="تصاعد شبکه">
+<meta property="og:description" content="از ۱ نفر تا ۹۴۳ نفر در ۱۱ ماه؛ ماه به ماه ببین.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ECE7DF">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <div id="frame">
+    <div id="stage">
+      <header id="top">
+        <div id="brand">تصاعدِ شبکه</div>
+        <div id="plans" role="radiogroup" aria-label="انتخاب طرح"></div>
+      </header>
+
+      <!-- intro -->
+      <section class="scene" id="sc-intro">
+        <div class="bigq">اگه هر نفر فقط <b>ماهی یه نفر</b> بیاره…</div>
+        <div class="bigq2">یازده ماه بعد، شبکه‌ت چند نفره؟</div>
+        <div class="bignum" id="introNum">۱</div>
+        <div class="bigunit">نفر</div>
+      </section>
+
+      <!-- rules -->
+      <section class="scene" id="sc-rules">
+        <h2 class="sch">قانون‌ها</h2>
+        <div class="rule" data-at="0.08"><i>۱</i><div><b>ماه اول:</b> طرحتو کامل خرید می‌زنی<small id="rFull"></small></div></div>
+        <div class="rule" data-at="0.2"><i>۲</i><div><b>از ماه دوم:</b> هر ماه نصفش<small id="rHalf"></small></div></div>
+        <div class="rule" data-at="0.36"><i>۳</i><div><b>هر نفر ماهی ۱ نفر</b> میاره، تا ۵ نفر بشه</div></div>
+        <div class="rule" data-at="0.55"><i>۴</i><div><b>پورسانت تو:</b> ۵٪ از کل فروش شبکه‌ت</div></div>
+        <div class="rule hot" data-at="0.74"><i>!</i><div><b>خرید = امتیاز</b> · <b>پورسانت = تومان</b><small>هر ۱ امتیاز = ۱,۰۰۰ تومان</small></div></div>
+      </section>
+
+      <!-- months: network -->
+      <section class="scene" id="sc-net">
+        <div id="monthBadge"><span>ماه</span><b id="mNum">۱</b><em id="mTag"></em></div>
+        <canvas id="net" width="1000" height="1000"></canvas>
+        <div id="legend"><span>رنگِ هر نقطه = ماهی که وارد شد</span><i id="legendBar"></i></div>
+        <div id="stats">
+          <div><small>نفرِ تازه</small><b id="sNew">۰</b></div>
+          <div><small>کلِ شبکه‌ت</small><b id="sAll">۰</b></div>
+          <div><small>فروش شبکه (امتیاز)</small><b id="sSales">۰</b></div>
+          <div class="money"><small>پورسانت تو این ماه</small><b id="sCom">۰</b><em>تومان</em></div>
+        </div>
+        <div id="detail"></div>
+      </section>
+
+      <!-- end -->
+      <section class="scene" id="sc-end">
+        <h2 class="sch">پورسانت تو، ماه به ماه <small>(تومان)</small></h2>
+        <div id="chart"></div>
+        <table id="totals"></table>
+        <div class="endline">تو فقط <b>۵ نفر</b> آوردی… شبکه‌ت شد <b>۹۴۳ نفر</b>. این یعنی <b>تصاعد</b>.</div>
+      </section>
+
+      <div id="sub"><span></span></div>
+
+      <nav id="months" aria-label="ماه‌ها"></nav>
+      <div id="ctrl">
+        <button id="pp" aria-label="پخش و توقف"></button>
+        <div id="bar"><i></i></div>
+        <button id="replay" aria-label="از اول">از اول</button>
+      </div>
+
+      <div id="start">
+        <div class="glow"></div>
+        <h1>تصاعدِ شبکه</h1>
+        <p>هر نفر فقط ماهی <b>یه نفر</b> میاره.<br>یازده ماه بعد چی می‌شه؟</p>
+        <div class="pick">طرحتو انتخاب کن:</div>
+        <div id="startPlans"></div>
+        <button class="go" id="go">شروع</button>
+        <small>صدای گوشی‌تون روشن باشه</small>
+      </div>
+    </div>
+  </div>
+</div>
+<audio id="voice" preload="auto" src="media/voice.mp3"></audio>
+<script src="cues.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
